@@ -1,0 +1,35 @@
+{
+ "firma": "Endify",
+ "alan_adi": "endify.com.tr",
+ "tarih": "2026-12-07",
+ "genel_puan": 30,
+ "rakip_ortalamasi": 63,
+ "genel_etiket": "Zayıf",
+ "alanlar": {
+  "arama": 0,
+  "harita": 0,
+  "yz": 0,
+  "site": 100,
+  "hiz": 98
+ },
+ "kiyas": {
+  "arama": 41,
+  "harita": 78,
+  "yz": 50,
+  "site": 86,
+  "hiz": 66
+ },
+ "kiyas_kaynagi": {
+  "arama": "Aynı aramalarda en üstte çıkan 3 işletme: yazilimdanismanligi.com.tr, ftcyazilim.com.tr, metroyazilim.com",
+  "harita": "Haritada aynı aramada çıkan ilk 3 işletme",
+  "yz": "Cevaplarda en çok anılan 3 işletme",
+  "site": "Rakip siteler: ftcyazilim.com.tr, turkiyebilisim.com.tr, yazilimdanismanligi.com.tr",
+  "hiz": "Rakip siteler: ftcyazilim.com.tr, turkiyebilisim.com.tr, yazilimdanismanligi.com.tr"
+ },
+ "oncelikler": [
+  "Müşterilerin hizmetinizi aradığı 3 aramanın hiçbirinde ilk sayfada değilsiniz (örnek: “özel yazılım firması istanbul”).",
+  "Google Haritalar’da işletmenize ait bir kayıt bulamadık; yakınınızdan arayan müşteri sizi haritada göremiyor.",
+  "Yapay zekaya hizmetinizle ilgili öneri sorduğumuz 2 sorunun hiçbirinde adınız geçmedi. Onun yerine önerilenler: logosteknoloji.com.tr, bilkomsis.com, bte.com.tr."
+ ],
+ "pdf": "endify-com-tr-google-gorunurluk-raporu.pdf"
+}

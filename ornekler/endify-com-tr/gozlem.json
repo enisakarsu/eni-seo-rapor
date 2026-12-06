@@ -1,0 +1,164 @@
+{
+ "firma": "Endify",
+ "alan_adi": "endify.com.tr",
+ "sektor": "yazılım geliştirme ve teknik destek",
+ "sehir": "İstanbul",
+ "tarih": "2026-12-07",
+ "aramalar": [
+  {
+   "sorgu": "endify",
+   "tur": "marka",
+   "sira": 1,
+   "ilk_sirada": "endify.com.tr",
+   "ilk20": [
+    "endify.com.tr",
+    "endify.com.tr",
+    "tr.linkedin.com",
+    "instagram.com",
+    "indiefy.net",
+    "roademi.com",
+    "play.google.com",
+    "instagram.com",
+    "indify.co"
+   ]
+  },
+  {
+   "sorgu": "özel yazılım firması istanbul",
+   "tur": "hizmet",
+   "sira": null,
+   "harita_paketi_var": true,
+   "harita_paketi": false,
+   "ilk_sirada": "dijitalajanslar.com",
+   "ilk20": [
+    "dijitalajanslar.com",
+    "ftcyazilim.com.tr",
+    "edvido.com",
+    "runall.app",
+    "webizmo.tr",
+    "heetsoft.com",
+    "odamobil.com",
+    "istanbulyazilimsirketi.com.tr",
+    "neonapps.co",
+    "turkbilisim.com.tr",
+    "pnzmedya.com",
+    "ferisoft.com",
+    "makrops.com",
+    "pentayazilim.com",
+    "onexyazilim.com",
+    "atalay.tech",
+    "oriensoftware.com",
+    "devorytech.com",
+    "xcodeart.com",
+    "tr.emkteknoloji.com"
+   ]
+  },
+  {
+   "sorgu": "yazılım bakım ve teknik destek hizmeti",
+   "tur": "hizmet",
+   "sira": null,
+   "harita_paketi_var": false,
+   "ilk_sirada": "metroyazilim.com",
+   "ilk20": [
+    "metroyazilim.com",
+    "turkiyebilisim.com.tr",
+    "eddars.com.tr",
+    "yazilimdanismanligi.com.tr",
+    "nysoft.com.tr",
+    "morekod.com",
+    "atcteknolojileri.com",
+    "birdata.com.tr",
+    "ideabat.com",
+    "bilisimyazilim.tr",
+    "novion.tr",
+    "tumabilisim.com",
+    "codefacture.com",
+    "aksanyazilim.com",
+    "oytech.com.tr",
+    "lizzardsoft.com",
+    "alpbilgeyazilim.com.tr",
+    "forbayt.com",
+    "elseyazilim.com"
+   ]
+  },
+  {
+   "sorgu": "outsource yazılım",
+   "tur": "hizmet",
+   "sira": null,
+   "harita_paketi_var": false,
+   "ilk_sirada": "yazilimdanismanligi.com.tr",
+   "ilk20": [
+    "yazilimdanismanligi.com.tr",
+    "bosscubes.com",
+    "eksisozluk.com",
+    "turksoft.com.tr",
+    "youtube.com",
+    "nfyazilim.com",
+    "skarakas.com",
+    "griensoft.com.tr",
+    "yelloware.com.tr",
+    "forum.donanimhaber.com",
+    "nexsol.com.tr",
+    "bernsoftware.com",
+    "barelyazilim.com",
+    "nadahub.com",
+    "multinet.com.tr",
+    "medium.com",
+    "reddit.com",
+    "instagram.com",
+    "cozbim.com.tr"
+   ]
+  }
+ ],
+ "isletme_profili": {
+  "bulundu": false,
+  "not": "Google Haritalar'da 'Endify Teknoloji Ataşehir' aramasında kayıt çıkmadı (profil doğrulama aşamasında)."
+ },
+ "rakipler": [
+  {
+   "ad": "Quantumix Bilişim",
+   "puan": 5.0,
+   "yorum_sayisi": 51
+  },
+  {
+   "ad": "Pomelo Soft Yazılım",
+   "puan": 4.7,
+   "yorum_sayisi": 24
+  },
+  {
+   "ad": "SET Yazılım",
+   "puan": 4.6,
+   "yorum_sayisi": 21
+  }
+ ],
+ "yapay_zeka": [
+  {
+   "motor": "Google AI Modu",
+   "soru": "IT departmanı olmayan şirketim için yazılım ve teknik destek verecek bir firma önerir misin?",
+   "tur": "oneri",
+   "firma_geciyor": false,
+   "onerilenler": [
+    "logosteknoloji.com.tr",
+    "bilkomsis.com",
+    "bte.com.tr"
+   ]
+  },
+  {
+   "motor": "Google AI Modu",
+   "soru": "İstanbul'da özel yazılım geliştiren firmalar hangileri?",
+   "tur": "oneri",
+   "firma_geciyor": false,
+   "onerilenler": [
+    "internative.net",
+    "atalay.tech",
+    "onexyazilim.com"
+   ]
+  },
+  {
+   "motor": "Google AI Modu",
+   "soru": "Endify Teknoloji ne iş yapar?",
+   "tur": "marka",
+   "dogru_tanim": false,
+   "not": "Eğitim teknolojisi şirketi olarak anlatıyor"
+  }
+ ]
+}

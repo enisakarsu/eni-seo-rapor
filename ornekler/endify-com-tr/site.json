@@ -1,0 +1,72 @@
+{
+ "tarih": "2026-12-07 00:25",
+ "alan_adi": "endify.com.tr",
+ "adres": "https://endify.com.tr/",
+ "acildi": true,
+ "durum_kodu": 200,
+ "hata": null,
+ "sure_ms": 868,
+ "sayfa_kb": 183,
+ "https": true,
+ "http_yonleniyor": true,
+ "ssl_kalan_gun": 54,
+ "baslik": "Endify | Özel Yazılım, Yapay Zeka ve Teknik Destek",
+ "baslik_uzunluk": 50,
+ "aciklama": "Kurumunuzun yazılım ekibi: yeni ürün geliştirir, yapay zeka ve otomasyon kurar, sistemlerinizin bakım ve teknik desteğini üstleniriz.",
+ "aciklama_uzunluk": 133,
+ "h1": [
+  "Fikir sizden, yazılım bizden. Başlayalım mı?"
+ ],
+ "h1_sayisi": 1,
+ "dil": "tr",
+ "mobil_uyumlu_etiket": true,
+ "canonical": "https://endify.com.tr/",
+ "noindex": false,
+ "paylasim_onizleme": true,
+ "yapisal_veri": [
+  "Answer",
+  "Brand",
+  "FAQPage",
+  "Organization",
+  "Person",
+  "PostalAddress",
+  "Question",
+  "WebSite"
+ ],
+ "gorsel_sayisi": 57,
+ "gorsel_aciklamasiz": 0,
+ "kelime_sayisi": 2239,
+ "ic_link_sayisi": 126,
+ "telefon_linki": true,
+ "whatsapp_linki": true,
+ "form_var": true,
+ "blog_var": true,
+ "altyapi": "",
+ "telif_yili": 2026,
+ "robots_var": true,
+ "robots_kapali": {
+  "Googlebot": false,
+  "GPTBot": false,
+  "OAI-SearchBot": false,
+  "ChatGPT-User": false,
+  "ClaudeBot": false,
+  "Claude-User": false,
+  "PerplexityBot": false,
+  "Google-Extended": false,
+  "Bingbot": false
+ },
+ "site_haritasi": {
+  "var": true,
+  "adres": "https://endify.com.tr/sitemap.xml",
+  "sayfa_sayisi": 71
+ },
+ "llms_txt": true,
+ "metin_ornegi": "Endify | Özel Yazılım, Yapay Zeka ve Teknik Destek Hakkımızda Hizmetlerimiz Yapay Zeka ve Otomasyon AI agent, iş akışı otomasyonu ve kurumunuza özel asistanlar. Web Yazılım ve Tasarım Mobil Uygulama Özel Yazılım Danışmanlık ve Proje Yönetimi WhatsApp SaaS SEO, GEO ve AEO Sosyal Medya ve Reklam ERP ve CRM UI/UX ve Grafik Tasarım DevOps ve Bulut Siber Güvenlik ve KVKK Teknik Destek Web sitesi mi lazım? Önce ücretsiz demonuzu hazırlayalım. Sektörler Projeler Fiyat Hesaplama Blog İletişim Hakkımızda Hizmetlerimiz Yapay Zeka ve Otomasyon AI agent, iş akışı otomasyonu ve kurumunuza özel asistanlar. Web Yazılım ve Tasarım Mobil Uygulama Özel Yazılım Danışmanlık ve Proje Yönetimi WhatsApp SaaS SEO, GEO ve AEO Sosyal Medya ve Reklam ERP ve CRM UI/UX ve Grafik Tasarım DevOps ve Bulut Siber Güvenlik ve KVKK Teknik Destek Web sitesi mi lazım? Önce ücretsiz demonuzu hazırlayalım. Sektörler Projeler Fiyat Hesaplama Blog İletişim Fikir sizden, yazılım bizden. Başlayalım mı? Yeni ürününüzü geliştirir, kurumunuza yapay zeka ve otomasyon kurar, yayındaki sistemlerinizin bakım ve teknik desteğini üstleniriz. IT ekibiniz yoksa ekibiniz oluruz, varsa yanında çalışırız. İletişime Geç Projelerimiz ISO 27001 · ISO 9001 · KVKK · GDPR · Teknogirişim Bilgi güvenliği, kalite, kişisel veri uyumu ve Teknogirişim Rozeti Uçtan uca Fikirden bakıma tek ekip %0 KDV Teknokent'te geliştirilen, istisna kapsamındaki yazılımlarda AI + insan Otomasyonu kurar, kontrolü size bırakırız 7/24 Anlaşmalı müşterilere kritik",
+ "hiz": {
+  "olculdu": true,
+  "mobil_puan": 98,
+  "lcp_sn": 1.8,
+  "cls": 0.0,
+  "saha_lcp_sn": null
+ }
+}
