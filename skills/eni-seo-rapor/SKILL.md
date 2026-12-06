@@ -43,7 +43,7 @@ gozlem.json          # Senin tarayıcıda topladıkların (şema: references/ver
 rapor.html, <alan>-google-gorunurluk-raporu.pdf, eposta-ilk.txt, eposta-rapor.txt, ozet.json
 ```
 
-Betikler bu skill'in `scripts/` klasöründedir (`~/.claude/skills/eni-seo-rapor/scripts/`). Python 3.9+ yeterli (Mac’te hazır gelen sürüm), ek paket gerekmez; PDF için
+Betikler bu skill'in `scripts/` klasöründedir: `~/.claude/skills/eni-seo-rapor/scripts/` (kurulum aracı bazen `~/.agents/skills/eni-seo-rapor/` altına koyar; hangisi varsa onu kullan). Aşağıdaki komutlarda `~/.claude/skills/eni-seo-rapor` bu klasör demektir. Python 3.9+ yeterli (Mac’te hazır gelen sürüm), ek paket gerekmez; PDF için
 Google Chrome gerekir (Playwright kuruluysa o kullanılır).
 
 ## Modlar
