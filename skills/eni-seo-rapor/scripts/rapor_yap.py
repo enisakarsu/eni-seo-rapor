@@ -390,7 +390,7 @@ def uret(klasor):
     S.append(f'''<div class="s">{ust}<h2>Önce ne yapılmalı?</h2><p class="giris">Bulduklarımızın içinden, müşteri kazanmanıza en çok etki edecek üç başlık:</p><ol class="oncelik">{ol}</ol>
 <div class="cta"><div><h3>Ücretsiz 30 dakikalık görüşme</h3><p>Raporu birlikte açalım; hangi adımın sizin için en hızlı sonuç vereceğini konuşalım. Detaylı bilgi ve destek için takvimden size uygun saati seçebilirsiniz.</p></div><a class="btn" href="{e(sr["randevu"])}">Randevu oluşturun</a><span class="link">Randevu bağlantısı: <a href="{e(sr["randevu"])}">{e(sr["randevu"])}</a></span></div>
 <div class="imza"><div><b>{e(ki["ad"])}</b><br>{e(ki["unvan"])}, {e(sr["ad"])}<br>E-posta: <a href="mailto:{e(ki["eposta"])}">{e(ki["eposta"])}</a><br>Web: <a href="{e(sr["web"])}">{e(web)}</a></div>
-<div class="kunye"><b style="font-size:10.5pt;color:#1c2733">{e(sr["unvan"])}</b><br>{e(sr["adres"])}<br>Telefon: {e(sr["telefon"])} · {e(sr["eposta"])}<br>MERSİS No: {e(sr["mersis"])}<br>KEP: {e(sr["kep"])}</div></div>
+<div class="kunye"><b style="font-size:10.5pt;color:#1c2733">{e(sr["unvan"])}</b><br>{e(sr["adres"])}<br>E-posta: {e(sr["eposta"])}<br>MERSİS No: {e(sr["mersis"])}<br>KEP: {e(sr["kep"])}</div></div>
 <p class="not" style="margin-top:7mm">Bu rapor {e(tarih)} tarihinde, herkesin görebildiği bilgilerle hazırlanmıştır; sitenize ya da hesaplarınıza erişilmemiştir. Sıralama ve yapay zeka cevapları kişiye, konuma ve zamana göre değişebilir. Rakip karşılaştırması yalnız herkese açık bilgilerle yapılmıştır.</p>{alt(6)}</div>''')
 
     h = f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>{e(firma)} · Google ve yapay zeka görünürlük raporu</title><style>{fontlar()}{CSS}</style></head><body>{"".join(S)}</body></html>'

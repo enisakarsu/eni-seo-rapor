@@ -30,7 +30,7 @@ Bir alan adı verirsiniz; skill şunları yapar:
 | 4 | **Yapay zeka asistanları** | Sorulan sorular, adınız geçti mi, onun yerine kimler önerildi (grafik); marka sorulduğunda doğru tanıtılıyor mu |
 | 5 | **Web sitesinin sağlığı** | 15 kontrol (güvenli bağlantı, Google başlığı ve tanıtım cümlesi, telefona uyum, işletme kimliği bilgisi, site haritası, Google ve yapay zeka erişimi, görsel açıklamaları, sertifika, iletişim kolaylığı, paylaşım önizlemesi...) ve rakip sitelerle kıyas |
 | 5 | **Hız ve telefonda görünüm** | Google'ın telefon hız puanı, ana içeriğin kaç saniyede göründüğü, rakiplerle kıyas |
-| 6 | **Önce ne yapılmalı?** | En çok etki edecek 3 başlık; ücretsiz 30 dakikalık görüşme için randevu bağlantısı; Ayça Nilay Laskan'ın iletişim bilgileri; Endify künyesi (adres, telefon, MERSİS, KEP) |
+| 6 | **Önce ne yapılmalı?** | En çok etki edecek 3 başlık; ücretsiz 30 dakikalık görüşme için randevu bağlantısı; Ayça Nilay Laskan'ın iletişim bilgileri; Endify künyesi (adres, e-posta, MERSİS, KEP; telefon numarası yazılmaz) |
 
 Puanlar: **75 ve üstü İyi · 50-74 Geliştirilebilir · 50 altı Zayıf.** Her başlık yalnızca rakipler için de ölçülebilen bilgiyle
 puanlanır, böylece kıyas adil olur. Ayrıntı: [puanlama.md](skills/eni-seo-rapor/references/puanlama.md).
